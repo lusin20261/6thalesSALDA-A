@@ -24,8 +24,13 @@ print("")
 print("producto:",productoA)
 print("cantidad:",cantidadA)
 print("precio unitario:",precioA)
-print("TOTAL A PAGAR: S/.")
-
+print("TOTAL A PAGAR: S/.",cantidad*precio)
+print("")
+print("producto:",productoB)
+print("cantidad:",cantidadB)
+print("precio unitario:",precioB)
+print("TOTAL A PAGAR: S/.",cantidad*precio)
+GI
 
 
 
