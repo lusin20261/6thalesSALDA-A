@@ -17,42 +17,42 @@ while True:
 
     if opcion == "1":
         num1 = input("Ingresa el primer numero: ")
-        num1 = int("num1")
+        num1 = int(num1)
         num2 = input("Ingresa el segundo numero: ")
-        num2 = int("num2")
-        print("El rusultado de la suma es:",num1 + num2)
+        num2 = int(num2)
+        print("El rusultado de la suma es:", num1 + num2)
   
     elif opcion == "2":
-            num1 = input("Ingresa el primer numero: ")
-            num1 = int("num1")
-            num2 = input("Ingresa el segundo numero: ")
-            num2 = int("num2")
-            print("El rusultado de la suma es:",num1-num2)
+        num1 = input("Ingresa el primer numero: ")
+        num1 = int(num1)
+        num2 = input("Ingresa el segundo numero: ")
+        num2 = int(num2)
+        print("El rusultado de la resta es:", num1-num2)
 
     elif opcion == "3":
-            num1 = input("Ingresa el primer numero: ")
-            num1 = int("num1")
-            num2 = input("Ingresa el segundo numero: ")
-            num2 = int("num2")
-            print("El rusultado de la potenciaes:",num1**num2)
+        num1 = input("Ingresa el primer numero: ")
+        num1 = int(num1)
+        num2 = input("Ingresa el segundo numero: ")
+        num2 = int(num2)
+        print("El rusultado de la potenciaes:", num1**num2)
 
     elif opcion == "4":
-            num1 = input("Ingresa el primer numero : ")
-            num1 = int("num1")
-            num2 = input("Ingresa el segundo numero : ")
-            num2 = int("num2")
-            print("El resultado de la division es:", num1 / num2)
+        num1 = input("Ingresa el primer numero : ")
+        num1 = int(num1)
+        num2 = input("Ingresa el segundo numero : ")
+        num2 = int(num2)
+        print("El resultado de la division es:", num1 / num2)
 
     elif opcion == "5":
-            num1 = input("Ingresa el primer numero: ")
-            num1 = int("num1")
-            num2 = input("Ingresa el segundo numero: ")
-            num2 = int("num2")
-            print("El rusultado de la multiplicacion es:",num1*num2)
+        num1 = input("Ingresa el primer numero: ")
+        num1 = int(num1)
+        num2 = input("Ingresa el segundo numero: ")
+        num2 = int(num2)
+        print("El rusultado de la multiplicacion es:", num1*num2)
 
     elif opcion =="6":
-            print("¡Grasias por usar la calculadora!")
-            break
+        print("¡Grasias por usar la calculadora!")
+        break
 
     else:
         print("Opcion incorecta; Intenta nuevamente.")
